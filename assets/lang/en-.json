@@ -1,0 +1,17 @@
+{
+    "app_title": "Flutter Boilerplate",
+    "login": "Login",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "welcome": "Welcome",
+    "home": "Home",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "please_wait": "Please wait...",
+    "invalid_credentials": "Invalid credentials",
+    "network_error": "Network error occurred",
+    "something_went_wrong": "Something went wrong",
+    "retry": "Retry"
+}

@@ -1,0 +1,48 @@
+name: flutter_boiler_palte_template
+description: "A Flutter boilerplate template with Clean Architecture."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State Management
+  flutter_bloc: ^8.1.5
+
+  # Dependency Injection
+  get_it: ^7.7.0
+
+  # Navigation
+  go_router: ^14.2.7
+
+  # HTTP Client
+  dio: ^5.4.3+1
+
+  # Secure Storage
+  flutter_secure_storage: ^9.2.2
+
+  # Localization
+  easy_localization: ^3.0.7
+
+  # JSON Serialization
+  json_annotation: ^4.9.0
+
+  # Utilities
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.9
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/lang/

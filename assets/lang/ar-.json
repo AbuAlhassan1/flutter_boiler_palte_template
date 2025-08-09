@@ -1,0 +1,17 @@
+{
+    "app_title": "قالب Flutter",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "welcome": "مرحبا",
+    "home": "الرئيسية",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "please_wait": "يرجى الانتظار...",
+    "invalid_credentials": "بيانات غير صحيحة",
+    "network_error": "حدث خطأ في الشبكة",
+    "something_went_wrong": "حدث خطأ ما",
+    "retry": "إعادة المحاولة"
+}
